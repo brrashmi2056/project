@@ -10,3 +10,7 @@ header {
   margin: 20px;
   padding: 10px;
 }
+.skills ul {
+  list-style: square;
+  padding-left: 20px;
+}
